@@ -29,7 +29,7 @@ In Elementor: Custom Fonts, add a font named Muse and upload the WOFF2 files wit
 
 Muse is based on Noto Sans Hebrew, Copyright 2022 The Noto Project Authors (https://github.com/notofonts/hebrew).
 
-Changes from the original: renamed, scaled to 93%, and reshaped Hebrew letters het, final mem, samekh and final pe.
+Changes from the original: renamed, scaled to 93%, reshaped Hebrew letters vav, het, final mem, final nun, samekh, ayin and final pe, a wider M, and Latin letters resized so that capitals and tall lowercase letters match the height of lamed.
 
 Licensed under the SIL Open Font License 1.1, see `OFL.txt`. Free to use, modify and share under the same license.
 
